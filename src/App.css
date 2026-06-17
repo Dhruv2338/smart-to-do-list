@@ -1,0 +1,192 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:
+  linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+}
+
+.app{
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:20px;
+}
+
+.todo-container{
+
+  width:100%;
+  max-width:700px;
+
+  background:rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(10px);
+
+  padding:30px;
+
+  border-radius:25px;
+
+  box-shadow:
+  0 8px 32px rgba(0,0,0,0.2);
+
+  border:
+  1px solid rgba(255,255,255,0.2);
+}
+
+h1{
+  text-align:center;
+  color:white;
+  margin-bottom:25px;
+  font-size:35px;
+}
+
+.input-box{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.input-box input{
+  flex:1;
+
+  padding:14px;
+
+  border:none;
+  border-radius:12px;
+
+  outline:none;
+
+  font-size:16px;
+}
+
+.input-box button{
+
+  padding:14px 22px;
+
+  border:none;
+  border-radius:12px;
+
+  background:#00c896;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:16px;
+  font-weight:bold;
+
+  transition:0.3s;
+}
+
+.input-box button:hover{
+  transform:scale(1.05);
+}
+
+.task-list{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.task-card{
+
+  background:rgba(255,255,255,0.2);
+
+  padding:18px;
+
+  border-radius:18px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  backdrop-filter:blur(10px);
+}
+
+.task-content h3{
+  color:white;
+  margin-bottom:8px;
+  cursor:pointer;
+}
+
+.task-content p{
+  color:#f1f1f1;
+  margin-bottom:5px;
+}
+
+.task-content span{
+  color:#ddd;
+  font-size:14px;
+}
+
+.completed{
+  text-decoration:line-through;
+  opacity:0.5;
+}
+
+.btn-group{
+  display:flex;
+  gap:10px;
+}
+
+.edit-btn{
+
+  background:#ffb703;
+
+  border:none;
+  color:white;
+
+  padding:10px 14px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+}
+
+.delete-btn{
+
+  background:#ff4d6d;
+
+  border:none;
+  color:white;
+
+  padding:10px 14px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+}
+
+.edit-btn:hover,
+.delete-btn:hover{
+  opacity:0.8;
+}
+
+@media(max-width:600px){
+
+  .task-card{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+  }
+
+  .btn-group{
+    width:100%;
+  }
+
+  .btn-group button{
+    flex:1;
+  }
+}
